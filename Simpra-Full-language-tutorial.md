@@ -82,7 +82,7 @@ let percent = Transfer.Amount * 0.05
 
 ### Comparison
 
-- `is`, `is not`, `<`, `<=`, `>`, `>=`, `==`, `!=`
+- `is`, `is not`, `<`, `<=`, `>`, `>=`
 
 ```simpra
 return Transfer.Amount > 100
@@ -369,7 +369,7 @@ end
 
 ### Supported Operators
 - Arithmetic: `+`, `-`, `*`, `/`, `%`, `//`
-- Comparison: `is`, `is not`, `<`, `<=`, `>`, `>=`, `==`, `!=`
+- Comparison: `is`, `is not`, `<`, `<=`, `>`, `>=`
 - Logical: `and`, `or`, `not`
 - Membership: `in`, `not in`
 - Pattern: `matches`, `like`
