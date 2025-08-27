@@ -1,5 +1,3 @@
-# Simpra DSL Language Tutorial
-
 Simpra DSL is a powerful, type-safe, and extensible expression language for .NET, designed for business rules, data validation, and dynamic logic. It is especially useful for financial and ISO 20022-based data models.
 
 ---
